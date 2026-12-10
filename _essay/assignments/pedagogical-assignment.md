@@ -61,6 +61,3 @@ part: Teaching
       6. Commit, wait for the green check  
       7. Optional, for anyone who finishes early:   
          1) Images added by URL still load from other sites. Download each image into the repo's objects folder and replace its "url" in published.json with the new path, such as /objects/printer.jpg. Do the same for any custom marker "icon".  
-10. **Anticipated challenges:**  
-    1. Coordinates typed without the space in lat:\#\#\# lon:\#\#\#  
-    2. Image URLs that do not end in an image extension
