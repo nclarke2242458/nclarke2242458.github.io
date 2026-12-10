@@ -25,7 +25,7 @@ The other two pieces represent traditional marbled paper. The first, containing 
 <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
 
 <model-viewer
-  src="{{ '/objects/mold.glb' | relative_url }}"
+  src="{{ '/objects/stripy.glb' | relative_url }}"
   alt="3D Scan, stripy"
   auto-rotate
   camera-controls
@@ -37,7 +37,7 @@ The second piece, containing publications from January to June 1860 (labeled as 
 <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
 
 <model-viewer
-  src="{{ '/objects/stripy.glb' | relative_url }}"
+  src="{{ '/objects/mold.glb' | relative_url }}"
   alt="3D Scan, mold" 
   auto-rotate
   camera-controls
