@@ -44,6 +44,12 @@ The second piece, containing publications from January to June 1860 (labeled as 
   style="width: 100%; height: 500px;">
 </model-viewer>
 
-The scans were produced using "Scaniverse." This was my first time using the tool, and I am impressed by its capabilities. Is it really necessary to represent the covering in this way? Perhaps not. However, I will be using this software when I present at a conference on manufactured marbling, accompanied by a video of the book spinning. This representation has a fun interactivity that I believe provokes curiosity about the object and enhances our impression of it. In online settings and presentations, it allows us to get as close as possible to an experience similar to encountering the original item.
+I made these scans with Scaniverse, a 3D-scanning app. This was my first time using it, and there was a small learning curve in figuring out how to apply the tool to a book without the proper scanning setup.
 
-This process took me an hour in total, with each scan taking about three minutes. The first attempt required several scans because of lighting issues, which were a major challenge in my preliminary efforts. If I were to publish these as artifacts for further study, I would certainly dedicate more time to perfecting the scans of the other books in my possession.
+Is a rotating digital model really the best way to represent a marbled covering? Perhaps not. A good photograph records the pattern, and for many purposes a photograph is enough. Still, I plan to use Scaniverse when I present on manufactured marbling at a conference. In addition to the 3d abilities presented here, you can easily export a video of the book turning slowly on screen.
+
+Why use the scan/video instead of a video? As the book spins, your eye moves to different places, and it focuses more on the effects of each pattern. The audience sees the covering wrap around the boards and spine as part of a single object rather than a flat sample. That movement prompts questions, like where the pattern breaks or repeats. This is extremely important to the natural discovery of the manufactured pattern. I think it encourages our curiosity about the object's impression. Online and in conference talks, where no one can handle the book, a scan brings viewers as close as they can get to encountering the original.
+
+The work took about an hour in total. Each scan lasted roughly three minutes, but my first attempt failed because of the lighting. Glare washed out parts of the pattern and blurred the book's edges, so I had to repeat the scan several times before the result was usable. Lighting was the main obstacle in these early efforts, and anyone trying the method should plan for it.
+
+If I were to publish them as artifacts for further study, I would give each one more time and control the light more carefully. Still, for a free app, it serves its purpose well.
