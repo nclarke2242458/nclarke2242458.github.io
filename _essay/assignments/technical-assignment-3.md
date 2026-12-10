@@ -52,4 +52,4 @@ Why use the scan/video instead of a picture? As the book spins, your eye moves t
 
 The work took about an hour in total. Each scan lasted roughly three minutes, but my first attempt failed because of the lighting. Glare washed out parts of the pattern and blurred the book's edges, so I had to repeat the scan several times before the result was usable. Lighting was the main obstacle in these early efforts, and anyone trying the method should plan for it.
 
-If I were to publish them as artifacts for further study, I would give each one more time and control the light more carefully. Still, for a free app, it serves its purpose well.
+If I were to publish them as artifacts for further study, I would give each one more time and control the light more carefully. There's detail that isn't represented well on the spine and backs. Still, for a free app, it serves its purpose well.
