@@ -79,8 +79,3 @@ The map's data file and the StoryMapJS code live in the participant's repository
 5. Edit `technical-assignment-1.md` and add the map code.
 6. Commit and wait for the green check.
 7. Optional, for anyone who finishes early: images added by URL still load from other sites. Download each image into the repo's `objects` folder and replace its `"url"` in `published.json` with the new path, such as `/objects/printer.jpg`. Do the same for any custom marker `"icon"`.
-
-### Anticipated challenges
-
-1. Coordinates typed without the space in `lat:### lon:###`
-2. Image URLs that do not end in an image extension
