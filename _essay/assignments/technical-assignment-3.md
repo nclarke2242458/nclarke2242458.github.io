@@ -4,7 +4,7 @@ order: 10
 part: Technical
 ---
 
-##The *Dublin University Magazine* Bindings: True Marbling vs. Manufactured Marbling
+# The *Dublin University Magazine* Bindings: True Marbling vs. Manufactured Marbling
 
 The following includes three 3D scans of the 19th-century periodical, the *Dublin University Magazine*. None of the examples are printer's bindings, which are typically identified by plain cloth bindings, making this collection a unique set of pieces. However, one of them stands out from the others. 
 
@@ -43,3 +43,7 @@ The second piece, containing publications from January to June 1860 (labeled as 
   camera-controls
   style="width: 100%; height: 500px;">
 </model-viewer>
+
+The scans were produced using "Scaniverse." This was my first time using the tool, and I am impressed by its capabilities. Is it really necessary to represent the covering in this way? Perhaps not. However, I will be using this software when I present at a conference on manufactured marbling, accompanied by a video of the book spinning. This representation has a fun interactivity that I believe provokes curiosity about the object and enhances our impression of it. In online settings and presentations, it allows us to get as close as possible to an experience similar to encountering the original item.
+
+This process took me an hour in total, with each scan taking about three minutes. The first attempt required several scans because of lighting issues, which were a major challenge in my preliminary efforts. If I were to publish these as artifacts for further study, I would certainly dedicate more time to perfecting the scans of the other books in my possession.
