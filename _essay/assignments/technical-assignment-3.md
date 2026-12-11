@@ -21,6 +21,8 @@ The first example, containing publications from the year 1862, features manufact
 </model-viewer>
 
 
+
+
 The other two pieces represent traditional marbled paper. The first, containing publications from July to December 1860 (labeled as Volume No. 56), shows an example of "shell" (1110) marbling. 
 <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
 
@@ -33,7 +35,9 @@ The other two pieces represent traditional marbled paper. The first, containing 
 </model-viewer>
 
 
-The second piece, containing publications from January to June 1860 (labeled as Volume No. 55), is an example of "Spanish" (1112ad) marbling.
+
+
+The last piece, containing publications from January to June 1860 (labeled as Volume No. 55), is an example of "Spanish" (1112ad) marbling.
 <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
 
 <model-viewer
