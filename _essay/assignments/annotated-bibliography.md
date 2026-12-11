@@ -6,6 +6,7 @@ part: Teaching
 
 # Irish Gothic and Computational Methods
 
+
 ## Killeen, Jarlath. *The Emergence of Irish Gothic Fiction: History, Origins, Theories*. Edinburgh UP, 2014. *JSTOR*, www.jstor.org/stable/10.3366/j.ctt9qdrh2.
 A foundational work in Irish Gothic scholarship, Killeen opens the book with arguments about the features that define the Irish Gothic and how scholars have come to distinguish it from a ‘genre’. Ultimately, he defines the Irish Gothic as a vehicle for liberal Anglican and Patriot politics, drawing on comparisons between canonical texts and adaptations of English Gothic concepts. He offers close readings of two mid-eighteenth-century texts, *The Adventures of Miss Sophia Berkley* and Thomas Leland's *Longsword*, and surveys the theoretical debates over the Irish Gothic from the 1980s onward. This book is the starting point for most of my research and a comprehensive overview of the concepts that have come to define scholarship since 2014.
 
