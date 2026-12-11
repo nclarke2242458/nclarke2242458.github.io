@@ -1,5 +1,5 @@
 ---
-title: Week 5: Critical Reading Summary
+title: Week 5, Critical Reading Summary
 order: 5
 part: Teaching
 ---
