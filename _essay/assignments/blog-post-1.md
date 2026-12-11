@@ -1,5 +1,5 @@
 ---
-title: Blog Post 1
+title: Justice for Dublin?
 order: 1
 part: Blog
 ---
