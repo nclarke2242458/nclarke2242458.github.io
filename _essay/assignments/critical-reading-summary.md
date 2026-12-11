@@ -10,7 +10,7 @@ order: 5
 part: Teaching
 ---
 
-# Maps and (Counter)Mappings
+# Maps and /(/Counter)Mappings
 
 I don’t know how it happened this year that everyone I was paired with for a group assignment focused on mapping in some form, but this semester-long trend kicked off with Gabriel. We led the Tuesday session for Week 5 on Maps and (Counter)Mappings. Feeling totally out of my depth, I turned to the readings we’d been given. Gabriel and I met for coffee before the session to discuss our takeaways. He was my rock through it all, and together we came up with these questions: What appears on maps? What is left on them? What do gaps in mapping tell us about wider structures? And, what digital strategies exist to fill those gaps?
 
